@@ -33,11 +33,9 @@ perspective distortion and enhances document images.
 - Image enhancement
 - Automated document scanning
 - Computer vision learning
+## Results
 
-## Project Status
-Independent Computer Vision Project.
-
-## Author
-Muhammad Naeem Atif
-
-GitHub: https://github.com/Naeematif
+The system processes an input document image through
+grayscale conversion, Gaussian blur, Canny edge detection,
+contour detection, perspective transformation and
+adaptive thresholding.
